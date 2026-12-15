@@ -3,7 +3,7 @@
 A feature-rich desktop application built with Python and Tkinter that provides a graphical interface for [yt-dlp](https://github.com/yt-dlp/yt-dlp). Designed to make downloading, searching, streaming, and managing media easier without having to manually work with command-line arguments.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-3.8-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-4.0-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Linux-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Python-3.x-yellow?style=for-the-badge">
